@@ -1,0 +1,18 @@
+{
+  "name": "BikeFit AI",
+  "short_name": "BikeFit",
+  "description": "Racefiets afstellen vanuit maten en een zij-opname.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3efe4",
+  "theme_color": "#1b2421",
+  "lang": "nl",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
